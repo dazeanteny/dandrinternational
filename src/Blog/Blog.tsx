@@ -4,7 +4,7 @@ import Navbar from "../Navbar/Navbar";
 import "./blog.scss";
 import Footer from "../Footer/Footer";
 import HomeContact from "../HomeContact/HomeContact";
-import { Link, NavLink, useNavigate } from "react-router-dom";
+import { useNavigate } from "react-router-dom";
 function Blog() {
   const navigate = useNavigate();
   const contactRef = useRef<HTMLElement>(null);
