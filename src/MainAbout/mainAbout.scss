@@ -1,0 +1,10 @@
+.MainAbout {
+  margin-top: 10rem;
+  margin-bottom: 10rem;
+}
+@media (max-width: 600px) {
+  .MainAbout {
+    margin-top: 5rem !important;
+    margin-bottom: 5rem !important;
+  }
+}
